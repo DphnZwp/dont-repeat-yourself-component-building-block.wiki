@@ -1,6 +1,7 @@
 # Figma ontwerpen van footer
 ## Eerste keuze
 Ik heb de zwarte gekozen, omdat Justin de navigatie zwart wou maken.
+
 ![Eerste keuze - Zwart](https://user-images.githubusercontent.com/69635977/208897562-4043cc8e-d8cf-4748-866d-d96f0c49bb76.png)
 
 ## Andere keuzes
